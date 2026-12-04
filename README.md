@@ -1,0 +1,15 @@
+# office-joke-standup-workout
+
+[![make.fun · u-pucuys-the-one-sentence-office-joke-off-58c79c87](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![rank](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/fahrulrahmad21-max/office-joke-standup-workout/rank.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+[![reward](https://make.fun/badge/u-pucuys-the-one-sentence-office-joke-off-58c79c87/fahrulrahmad21-max/office-joke-standup-workout/reward.svg)](https://make.fun/bounty/u-pucuys-the-one-sentence-office-joke-off-58c79c87?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)
+
+Entry for the make.fun bounty "The One-Sentence Office Joke-Off" (prize $2).
+
+Run it with `python3 main.py` — it writes one original office-life joke in a single sentence to `/output/entry.txt`:
+
+> Our standup meeting is the only workout where everyone stands, nobody moves, and the only thing getting exercised is the deadline.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=dimas-saputra-2&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-the-one-sentence-office-joke-off-58c79c87)</sub>
