@@ -15,6 +15,9 @@ OPENING = "Our standup meeting is the only workout where everyone stands,"
 MIDDLE = "nobody moves,"
 CLOSER = "and the only thing getting exercised is the deadline."
 
+# Built from named parts so each clause of the one-sentence joke stays
+# readable and editable on its own; " ".join() keeps exactly one space
+# between the clauses, so the output is a single sentence.
 LINE = " ".join([OPENING, MIDDLE, CLOSER])
 
 assert 1 <= len(LINE) <= MAX_CHARS, (
